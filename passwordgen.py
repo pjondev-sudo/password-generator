@@ -4,7 +4,6 @@ import os
 
 # === TWOJE ZAPISANE KONTA (aktualizowane automatycznie w tym pliku) ===
 konta = [
-    {'serwis': 'steam', 'konto': 'guf', 'haslo': 'un2X'},
 ]
 # === KONIEC LISTY KONT ===
 
