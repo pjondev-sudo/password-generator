@@ -1,0 +1,8 @@
+# Ignoruj plik z zapisanymi hasłami i kontami!
+baza_kont.json
+
+# Ignoruj pliki tymczasowe po PyInstallerze
+build/
+dist/
+*.spec
+__pycache__/
